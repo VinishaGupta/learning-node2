@@ -1,5 +1,5 @@
 const math=require("./maths");
 
+// console.log(math);
 console.log(math);
-console.log(add);
-console.log(add(1,2));
+console.log(math(1,2));
